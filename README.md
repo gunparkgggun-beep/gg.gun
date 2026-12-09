@@ -1,13 +1,25 @@
-# 𝗚𝗚/𝗚ᴜɴ 枪 — Discord Cloner Bot policies
+# GG/Gun All-in-One Discord Bot
 
-This package contains draft Terms of Service and Privacy Policy files.
+Welcome to the documentation for **GG/Gun**, an all-in-one Discord bot.
 
-## Publish on GitHub Pages
-1. Create a public GitHub repository, such as `gg-gun-cloner-policies`.
-2. Upload `terms.html` and `privacy.html` (HTML versions are recommended for direct public pages).
-3. In the repository, open **Settings → Pages**.
-4. Choose **Deploy from a branch**, branch `main`, folder `/(root)`, then Save.
-5. Wait for deployment and use the published URL shown in Settings → Pages.
-6. Add the two public page URLs to Discord Developer Portal → your application → General Information.
+## Documents
 
-Before publishing, replace the contact placeholders and make sure the privacy policy matches the bot's real data practices. Only use the cloner for servers and content you own or are authorized to reproduce.
+- [Privacy Policy (HTML)](privacy.html)
+- [Privacy Policy (Markdown)](privacy-policy.md)
+- [Terms of Service (HTML)](terms.html)
+- [Terms of Service (Markdown)](terms-of-service.md)
+
+## Before publishing
+
+Replace every `[PLACEHOLDER]` with accurate information. In particular:
+
+- `https://discord.gg/kvYuhqbKjS`
+- `gunpark.service@gmail.com`
+- `Database provider, if any (hosting provider is Bot-Hosting.net)`
+- `[DATA RETENTION PERIOD]`
+- `Gunpark`
+- `[EFFECTIVE DATE]`
+
+Review the privacy policy against the bot's real code and hosting setup. Do not claim that the bot collects, stores, deletes, or shares data in a way that it does not actually do. Remove features from the policy if the bot does not provide them.
+
+These documents are general templates, not legal advice. Make sure they comply with the laws that apply to the bot operator and its users.
