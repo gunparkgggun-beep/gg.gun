@@ -1,6 +1,6 @@
 # Terms of Service — GG/Gun All-in-One Discord Bot
 
-**Effective date:** [EFFECTIVE DATE]  
+  
 **Bot operator:** Gunpark  
 **Support:** https://discord.gg/kvYuhqbKjS  
 **Contact email:** gunpark.service@gmail.com
